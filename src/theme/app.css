@@ -1,0 +1,166 @@
+.production-run-page {
+  --padding-inline: 16px;
+  --surface-border-color: rgba(0, 0, 0, 0.12);
+}
+
+.production-run-content {
+  padding: 16px 0 24px;
+}
+
+.production-run-content--dense {
+  padding-top: 0;
+}
+
+.production-run-entity-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+}
+
+.production-run-entity-icon--compact {
+  width: 48px;
+  height: 48px;
+}
+
+.production-run-list-item {
+  --background: transparent;
+  --padding-start: 0;
+  --inner-padding-end: 0;
+  --min-height: 0;
+}
+
+.production-run-list-item__content {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--surface-border-color);
+}
+
+.production-run-list-item__details {
+  min-width: 0;
+}
+
+.production-run-list-item__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.production-run-header {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  padding: 16px var(--padding-inline) 12px;
+}
+
+.production-run-header__details {
+  min-width: 0;
+}
+
+.production-run-section-card {
+  margin: 0;
+}
+
+.production-run-section-card__content {
+  padding: 16px;
+}
+
+.production-run-section-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.production-run-section-card__header h2 {
+  margin: 0;
+}
+
+.production-run-section-card__body {
+  display: flex;
+  flex-direction: column;
+}
+
+.production-run-section-card__action {
+  width: 100%;
+  margin: 0;
+  border-top: 1px solid var(--surface-border-color);
+  --color: var(--ion-color-primary);
+  --padding-start: 16px;
+  --padding-end: 16px;
+  justify-content: flex-start;
+}
+
+.production-run-task-card {
+  margin: 0;
+}
+
+.production-run-task-card__content {
+  padding: 16px;
+}
+
+.production-run-task-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.production-run-task-card__title {
+  min-width: 0;
+}
+
+.production-run-task-card__eyebrow {
+  margin: 0 0 4px;
+}
+
+.production-run-task-card__title h2 {
+  margin: 0 0 4px;
+}
+
+.production-run-task-card__title p {
+  margin: 0;
+}
+
+.production-run-task-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.production-run-task-card__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.production-run-task-card__action {
+  margin: 16px 0 0;
+}
+
+.production-run-material-row {
+  --padding-start: 0;
+  --inner-padding-end: 0;
+}
+
+.production-run-state-view {
+  margin: 16px;
+}
+
+.production-run-state-view__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+}
